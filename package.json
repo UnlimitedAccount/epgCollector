@@ -51,6 +51,8 @@
     "@octokit/plugin-paginate-rest": "^14.0.0",
     "@octokit/plugin-rest-endpoint-methods": "^17.0.0",
     "@stylistic/eslint-plugin": "^5.10.0",
+    "@swc-node/register": "^1.12.1",
+    "@swc/core": "^1.16.18",
     "@swc/jest": "^0.2.36",
     "@types/cli-progress": "^3.11.6",
     "@types/fs-extra": "^11.0.4",
@@ -64,6 +66,7 @@
     "@types/lodash.uniqby": "^4.7.9",
     "@types/node": "^18.19.0",
     "@types/pako": "^2.0.4",
+    "@vercel/blob": "^2.9.0",
     "axios": "^1.7.9",
     "chalk": "^5.3.0",
     "cheerio": "^1.0.0",
@@ -103,9 +106,7 @@
     "tabletojson": "^4.1.12",
     "tough-cookie": "^4.1.4",
     "typescript": "^5.5.4",
-    "typescript-eslint": "^8.20.0",
-    "@swc-node/register": "^1.12.1",
-    "@swc/core": "^1.16.18"
+    "typescript-eslint": "^8.20.0"
   },
   "overrides": {
     "esbuild": "0.23.1"
