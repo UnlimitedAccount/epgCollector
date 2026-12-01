@@ -1,0 +1,302 @@
+diff --git a/Dockerfile.vercel b/Dockerfile.vercel
+new file mode 100644
+index 00000000..6cddc9d4
+--- /dev/null
++++ b/Dockerfile.vercel
+@@ -0,0 +1,12 @@
++FROM node:24-bookworm-slim
++WORKDIR /app
++
++ENV HUSKY=0
++COPY package.json package-lock.json .swcrc tsconfig.json ./
++COPY scripts ./scripts
++RUN npm ci
++
++COPY sites ./sites
++COPY joytv.channels.xml upload-epg.mjs vercel-epg.mjs ./
++
++CMD ["node", "vercel-epg.mjs"]
+diff --git a/package-lock.json b/package-lock.json
+index 340677f0..c1f82fca 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -111,7 +111,6 @@
+       "resolved": "https://registry.npmjs.org/@babel/core/-/core-7.29.7.tgz",
+       "integrity": "sha512-RgHBCvtjbOK2gXSNBNIkNoEc9qoVEtau3hj8gEqKQuL3HZAibKarWFEI3Lfm6EYKkLalOh8eSrj9b+ch9H/VBA==",
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "@babel/code-frame": "^7.29.7",
+         "@babel/generator": "^7.29.7",
+@@ -565,12 +564,36 @@
+         "kuler": "^2.0.0"
+       }
+     },
++    "node_modules/@emnapi/core": {
++      "version": "1.11.3",
++      "resolved": "https://registry.npmjs.org/@emnapi/core/-/core-1.11.3.tgz",
++      "integrity": "sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==",
++      "license": "MIT",
++      "optional": true,
++      "peer": true,
++      "dependencies": {
++        "@emnapi/wasi-threads": "1.2.3",
++        "tslib": "^2.4.0"
++      }
++    },
++    "node_modules/@emnapi/runtime": {
++      "version": "1.11.3",
++      "resolved": "https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.11.3.tgz",
++      "integrity": "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==",
++      "license": "MIT",
++      "optional": true,
++      "peer": true,
++      "dependencies": {
++        "tslib": "^2.4.0"
++      }
++    },
+     "node_modules/@emnapi/wasi-threads": {
+-      "version": "1.2.2",
+-      "resolved": "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.2.tgz",
+-      "integrity": "sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA==",
++      "version": "1.2.3",
++      "resolved": "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.3.tgz",
++      "integrity": "sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==",
+       "license": "MIT",
+       "optional": true,
++      "peer": true,
+       "dependencies": {
+         "tslib": "^2.4.0"
+       }
+@@ -3155,7 +3178,6 @@
+       "resolved": "https://registry.npmjs.org/@octokit/core/-/core-7.0.8.tgz",
+       "integrity": "sha512-L7y8eYc+AwxGr2PWI4WFt1VG4TiJ66c26BD16mXpYIlXxG0SMigM1+m4aTSlYyBr5BlQsGAlz8uDCoZN4SEMcg==",
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "@octokit/auth-token": "^6.0.0",
+         "@octokit/graphql": "^9.0.5",
+@@ -3526,6 +3548,37 @@
+         "node": ">=14.0.0"
+       }
+     },
++    "node_modules/@oxc-resolver/binding-wasm32-wasi/node_modules/@emnapi/core": {
++      "version": "1.11.2",
++      "resolved": "https://registry.npmjs.org/@emnapi/core/-/core-1.11.2.tgz",
++      "integrity": "sha512-TC8MkTuZUtcTSiFeuC0ksCh9QIJ5+F21MvZ4Wn4ORfYaFJ/0dsiudv5tVkejgwZlwQ39jL9WWDe2lz8x0WglOA==",
++      "license": "MIT",
++      "optional": true,
++      "dependencies": {
++        "@emnapi/wasi-threads": "1.2.2",
++        "tslib": "^2.4.0"
++      }
++    },
++    "node_modules/@oxc-resolver/binding-wasm32-wasi/node_modules/@emnapi/runtime": {
++      "version": "1.11.2",
++      "resolved": "https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.11.2.tgz",
++      "integrity": "sha512-kyOl3X0DuTiT1h2ft8r2fYO8JYtU9a9Xis/zBSiGArNaagCOWx90N1k2wxp18czFDH+OgcWGb5ZP/XMt3dcyPA==",
++      "license": "MIT",
++      "optional": true,
++      "dependencies": {
++        "tslib": "^2.4.0"
++      }
++    },
++    "node_modules/@oxc-resolver/binding-wasm32-wasi/node_modules/@emnapi/wasi-threads": {
++      "version": "1.2.2",
++      "resolved": "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.2.tgz",
++      "integrity": "sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA==",
++      "license": "MIT",
++      "optional": true,
++      "dependencies": {
++        "tslib": "^2.4.0"
++      }
++    },
+     "node_modules/@oxc-resolver/binding-win32-arm64-msvc": {
+       "version": "11.24.2",
+       "resolved": "https://registry.npmjs.org/@oxc-resolver/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-11.24.2.tgz",
+@@ -3971,7 +4024,6 @@
+       "integrity": "sha512-0cYQLkpcwUngg55TDwpwrrVOU+B6zh1NFbp+oS7dVFhmYkzaARelwugo/bzPJh1FrcnppmF+KTqioCGwyqbcEw==",
+       "hasInstallScript": true,
+       "license": "Apache-2.0",
+-      "peer": true,
+       "dependencies": {
+         "@swc/counter": "^0.1.3",
+         "@swc/types": "^0.1.28"
+@@ -4226,7 +4278,6 @@
+       "resolved": "https://registry.npmjs.org/@swc/types/-/types-0.1.28.tgz",
+       "integrity": "sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==",
+       "license": "Apache-2.0",
+-      "peer": true,
+       "dependencies": {
+         "@swc/counter": "^0.1.3"
+       }
+@@ -4458,7 +4509,6 @@
+       "resolved": "https://registry.npmjs.org/@types/node/-/node-18.19.130.tgz",
+       "integrity": "sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==",
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "undici-types": "~5.26.4"
+       }
+@@ -4547,7 +4597,6 @@
+       "resolved": "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.72.0.tgz",
+       "integrity": "sha512-0O+x3ynciD6zuXb1CKSu165haQV6ey53DKhHHUnujP7U+XlltJG+/keT0Xhd1HXCze+IHf7Tvt39ovyepX/LNw==",
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "@typescript-eslint/scope-manager": "8.72.0",
+         "@typescript-eslint/types": "8.72.0",
+@@ -4858,7 +4907,6 @@
+       "resolved": "https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz",
+       "integrity": "sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==",
+       "license": "MIT",
+-      "peer": true,
+       "bin": {
+         "acorn": "bin/acorn"
+       },
+@@ -5067,7 +5115,6 @@
+       "resolved": "https://registry.npmjs.org/axios/-/axios-1.20.0.tgz",
+       "integrity": "sha512-r8aOh8j9cGKpgQAqpzrUHnSIc6a59Y3Xf/cv8sy1DrHCkZHzQGEuoq1tARk6qSyDdtQGSDgpb9kFlruzPvrgwg==",
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "follow-redirects": "^1.16.0",
+         "form-data": "^4.0.6",
+@@ -5541,7 +5588,6 @@
+         }
+       ],
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "baseline-browser-mapping": "^2.11.29",
+         "caniuse-lite": "^1.0.30001816",
+@@ -7012,7 +7058,6 @@
+       "integrity": "sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==",
+       "deprecated": "This version is no longer supported. Please see https://eslint.org/version-support for other options.",
+       "license": "MIT",
+-      "peer": true,
+       "dependencies": {
+         "@eslint-community/eslint-utils": "^4.8.0",
+         "@eslint-community/regexpp": "^4.12.1",
+@@ -13201,7 +13246,6 @@
+       "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+       "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+       "license": "Apache-2.0",
+-      "peer": true,
+       "bin": {
+         "tsc": "bin/tsc",
+         "tsserver": "bin/tsserver"
+diff --git a/upload-epg.mjs b/upload-epg.mjs
+index bdeb05b2..9bb7f87a 100644
+--- a/upload-epg.mjs
++++ b/upload-epg.mjs
+@@ -2,13 +2,30 @@ import { readFile } from 'node:fs/promises'
+ import { gzipSync } from 'node:zlib'
+ import { put } from '@vercel/blob'
+ import parser from 'epg-parser'
++import { EPGGrabber } from 'epg-grabber'
+ 
+-const xml = await readFile(process.argv[2], 'utf8')
++const [guidePath, channelsPath] = process.argv.slice(2)
++const xml = await readFile(guidePath, 'utf8')
++const { programs } = parser.parse(xml)
+ 
+-if (!parser.parse(xml).programs.length) {
++if (!programs.length) {
+   throw new Error('La guida è vuota: mantengo quella già pubblicata.')
+ }
+ 
++if (channelsPath) {
++  const channels = EPGGrabber.parseChannelsXML(await readFile(channelsPath, 'utf8'))
++  const cutoff = Date.now() + 24 * 60 * 60 * 1000
++  const covered = new Set(programs.filter(program => new Date(program.stop).getTime() >= cutoff)
++    .map(program => program.channel))
++  const missing = channels.map(channel => channel.toObject())
++    .map(channel => channel.xmltv_id || channel.site_id)
++    .filter(id => !covered.has(id))
++
++  if (!channels.length || missing.length) {
++    throw new Error(`Guida con meno di 24 ore di copertura per: ${missing.join(', ') || 'nessun canale configurato'}`)
++  }
++}
++
+ const { url } = await put('guide.xml.gz', gzipSync(xml), {
+   access: 'public',
+   contentType: 'application/gzip',
+diff --git a/vercel-epg.mjs b/vercel-epg.mjs
+new file mode 100644
+index 00000000..fb67b90f
+--- /dev/null
++++ b/vercel-epg.mjs
+@@ -0,0 +1,60 @@
++import { execFile } from 'node:child_process'
++import { mkdtemp, rm } from 'node:fs/promises'
++import { createServer } from 'node:http'
++import { tmpdir } from 'node:os'
++import { join } from 'node:path'
++import { promisify } from 'node:util'
++
++const run = promisify(execFile)
++const channels = 'joytv.channels.xml'
++let running = false
++
++function send(response, status, body) {
++  response.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' })
++  response.end(JSON.stringify(body))
++}
++
++async function refreshGuide() {
++  const directory = await mkdtemp(join(tmpdir(), 'joytv-epg-'))
++  try {
++    const output = join(directory, 'guide.xml')
++    const { stdout } = await run(process.execPath, [
++      '-r', '@swc-node/register', 'scripts/commands/epg/grab.ts',
++      `--channels=${channels}`, '--days=3', `--output=${output}`
++    ], { timeout: 240_000 })
++    console.log(stdout.trim())
++    const upload = await run(process.execPath, ['upload-epg.mjs', output, channels], {
++      timeout: 30_000
++    })
++    return upload.stdout.trim()
++  } finally {
++    await rm(directory, { recursive: true, force: true }).catch(error => console.warn(error.message))
++  }
++}
++
++createServer(async (request, response) => {
++  if (request.url?.split('?')[0] !== '/api/refresh-epg') {
++    return send(response, 404, { error: 'Not found' })
++  }
++  if (request.method !== 'GET') {
++    response.setHeader('Allow', 'GET')
++    return send(response, 405, { error: 'Method not allowed' })
++  }
++  const secret = process.env.CRON_SECRET
++  if (!secret || request.headers.authorization !== `Bearer ${secret}`) {
++    return send(response, 401, { error: 'Unauthorized' })
++  }
++  if (running) return send(response, 409, { error: 'Refresh already running' })
++
++  running = true
++  try {
++    const url = await refreshGuide()
++    console.log(`EPG pubblicato: ${url}`)
++    send(response, 200, { url })
++  } catch (error) {
++    console.error('Aggiornamento EPG fallito:', error.stderr?.trim() || error.message)
++    send(response, 502, { error: 'EPG refresh failed' })
++  } finally {
++    running = false
++  }
++}).listen(Number(process.env.PORT ?? 80), '0.0.0.0')
+diff --git a/vercel.json b/vercel.json
+new file mode 100644
+index 00000000..d52c36ee
+--- /dev/null
++++ b/vercel.json
+@@ -0,0 +1,5 @@
++{
++  "$schema": "https://openapi.vercel.sh/vercel.json",
++  "framework": "container",
++  "crons": [{ "path": "/api/refresh-epg", "schedule": "0 2 * * *" }]
++}
