@@ -1,4 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
-  <channel site="raiplay.it" site_id="rai-1" lang="it" xmltv_id="Rai1.it@SD">RAI 1</channel>
+
+  <!-- Italia -->
+  <channel site="mediasetinfinity.mediaset.it" site_id="LB" lang="it" xmltv_id="20.it@SD">20Mediaset</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11342" lang="it" xmltv_id="Twentyseven.it@HD">27 TwentySeven</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KB" lang="it" xmltv_id="Boing.it@SD">Boing</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#472" lang="it" xmltv_id="Boomerang.it@SD">Boomerang</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD">Canale5</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9693" lang="it" xmltv_id="CartoonNetwork.it@HD">Cartoon Network</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#8133" lang="it" xmltv_id="Cielo.it@SD">Cielo</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#10893" lang="it" xmltv_id="Cine34.it@HD">Cine34</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#318" lang="it" xmltv_id="ComedyCentral.it@SD">Comedy Central</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#7588" lang="it" xmltv_id="TV2000.it@HD">Tv2000</channel>
+
+  <!-- beIN Sports, edizione MENA -->
+  <channel site="beinsports.com" site_id="7836FEA9-6B39-4A1A-8352-DC5FCB97A16C" lang="en" xmltv_id="beINSports1.qa@MENA">Bein Sports 1</channel>
+  <channel site="beinsports.com" site_id="FD1DD7DD-1E7B-4AA2-8682-BFA17338E653" lang="en" xmltv_id="beINSports2.qa@MENA">Bein Sports 2</channel>
+  <channel site="beinsports.com" site_id="8AEA2426-D451-4BA5-BF48-114A1F04B1A8" lang="en" xmltv_id="beINSports3.qa@MENA">Bein Sports 3</channel>
+
+  <!-- Svizzera: i canali Blue Sport Live trasmettono solo quando ci sono eventi -->
+  <channel site="tv.blue.ch" site_id="663" lang="de" xmltv_id="BlueSport1Live.ch" optional="true">Blue Sport 1 Live</channel>
+  <channel site="tv.blue.ch" site_id="511" lang="de" xmltv_id="BlueSport2Live.ch" optional="true">Blue Sport 2 Live</channel>
+  <channel site="tv.blue.ch" site_id="512" lang="de" xmltv_id="BlueSport3Live.ch" optional="true">Blue Sport 3 Live</channel>
+  <channel site="tv.blue.ch" site_id="513" lang="de" xmltv_id="BlueSport4Live.ch" optional="true">Blue Sport 4 Live</channel>
+  <channel site="tv.blue.ch" site_id="514" lang="de" xmltv_id="BlueSport5Live.ch" optional="true">Blue Sport 5 Live</channel>
+  <channel site="tv.blue.ch" site_id="515" lang="de" xmltv_id="BlueSport6Live.ch" optional="true">Blue Sport 6 Live</channel>
+  <channel site="tv.blue.ch" site_id="516" lang="de" xmltv_id="BlueSport7Live.ch" optional="true">Blue Sport 7 Live</channel>
+  <channel site="tv.blue.ch" site_id="484" lang="de" xmltv_id="BlueSport8Live.ch" optional="true">Blue Sport 8 Live</channel>
+  <channel site="tv.blue.ch" site_id="485" lang="de" xmltv_id="BlueSport9Live.ch" optional="true">Blue Sport 9 Live</channel>
+  <channel site="tv.blue.ch" site_id="486" lang="de" xmltv_id="BlueSport10Live.ch" optional="true">Blue Sport 10 Live</channel>
+  <channel site="tv.blue.ch" site_id="487" lang="de" xmltv_id="BlueSport11Live.ch" optional="true">Blue Sport 11 Live</channel>
+  <channel site="tv.blue.ch" site_id="488" lang="de" xmltv_id="BlueSport12Live.ch" optional="true">Blue Sport 12 Live</channel>
+  <channel site="tv.blue.ch" site_id="489" lang="de" xmltv_id="BlueSport13Live.ch" optional="true">Blue Sport 13 Live</channel>
+  <channel site="tv.blue.ch" site_id="490" lang="de" xmltv_id="BlueSport14Live.ch" optional="true">Blue Sport 14 Live</channel>
+  <channel site="tv.blue.ch" site_id="491" lang="de" xmltv_id="BlueSport15Live.ch" optional="true">Blue Sport 15 Live</channel>
+  <channel site="tv.blue.ch" site_id="492" lang="de" xmltv_id="BlueSport16Live.ch" optional="true">Blue Sport 16 Live</channel>
+  <channel site="tv.blue.ch" site_id="493" lang="de" xmltv_id="BlueSport17Live.ch" optional="true">Blue Sport 17 Live</channel>
+  <channel site="tv.blue.ch" site_id="483" lang="de" xmltv_id="BlueSport1.ch@SD">Blue Sport D1</channel>
+  <channel site="tv.blue.ch" site_id="494" lang="de" xmltv_id="BlueSport2.ch@SD">Blue Sport D2</channel>
+  <channel site="tv.blue.ch" site_id="1221" lang="de" xmltv_id="BlueZoomD.ch@SD">BlueSport Zoom DE</channel>
+  <channel site="sky.com" site_id="DE#141" lang="de" xmltv_id="SkySportMix.de@HD">CH Sky Sport Mix</channel>
+
+  <!-- CBS e DAZN -->
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#63a0e33a45264d000850ed7e" lang="en" xmltv_id="CBSSportsGolazoNetwork.us@SD">CBS Sports Golazo Network broadcast</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11402" lang="it" xmltv_id="ZonaDAZN.it@SD">DAZN 1</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11401" lang="it" xmltv_id="ZonaDAZN2.it@SD">DAZN 2</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11849" lang="it" xmltv_id="ZonaDAZN3.it@SD" optional="true">DAZN 3</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11850" lang="it" xmltv_id="ZonaDAZN4.it@SD" optional="true">DAZN 4</channel>
+  <channel site="dazn.com" site_id="1vi4p39obt24i1dtsmthi921tl" lang="de" xmltv_id="DAZNFastPlus.de">DAZN FAST</channel>
+  <channel site="dazn.com" site_id="1xx7lone8fvv21a2rpc5cji3jx" lang="de" xmltv_id="DAZNRise.de">DAZN RISE</channel>
+
+  <!-- Germania -->
+  <channel site="sky.com" site_id="DE#127" lang="de" xmltv_id="13thStreetUniversal.de@HD">DE 13th Street</channel>
+  <channel site="sky.com" site_id="DE#404" lang="de" xmltv_id="CartoonNetworkCEE.uk@Germany">DE Cartoon Network</channel>
+  <channel site="sky.com" site_id="DE#28" lang="de" xmltv_id="CartoonitoCEE.uk@Germany">DE Cartoonito</channel>
+  <channel site="sky.com" site_id="DE#402" lang="de" xmltv_id="CrimePlusInvestigation.de@SD">DE Crime+Investigation</channel>
+  <channel site="sky.com" site_id="DE#113" lang="de" xmltv_id="History.de@HD">DE History</channel>
+  <channel site="sky.com" site_id="DE#8667" lang="de" xmltv_id="NickJr.de@SD">DE NickJr</channel>
+  <channel site="sky.com" site_id="DE#27" lang="de" xmltv_id="Nicktoons.de@SD">DE Nicktoons</channel>
+  <channel site="sky.com" site_id="DE#110" lang="de" xmltv_id="SkyAtlantic.de@HD">DE Sky Atlantic</channel>
+  <channel site="sky.com" site_id="DE#116" lang="de" xmltv_id="SkyCinemaAction.de@HD">DE Sky Cinema Action</channel>
+  <channel site="sky.com" site_id="DE#107" lang="de" xmltv_id="SkyCinemaClassics.de@HD">DE Sky Cinema Classic</channel>
+  <channel site="web.magentatv.de" site_id="572" lang="de" xmltv_id="SkyCinemaFamily.de@SD">DE Sky Cinema Family</channel>
+  <channel site="web.magentatv.de" site_id="6210" lang="de" xmltv_id="SkyCinemaHighlights.de@HD">DE Sky Cinema Highlights</channel>
+  <channel site="sky.com" site_id="DE#131" lang="de" xmltv_id="SkyCinemaPremieren.de@HD">DE Sky Cinema Premieren</channel>
+  <channel site="sky.com" site_id="DE#13" lang="de" xmltv_id="SkyCrime.de@HD">DE Sky Crime</channel>
+  <channel site="sky.com" site_id="DE#112" lang="de" xmltv_id="SkyDocumentaries.de@HD">DE Sky Documentaries</channel>
+  <channel site="sky.com" site_id="DE#23" lang="de" xmltv_id="SkyKrimi.de@HD">DE Sky Krimi</channel>
+  <channel site="sky.com" site_id="DE#118" lang="de" xmltv_id="SkyNature.de@HD">DE Sky Nature</channel>
+  <channel site="sky.com" site_id="DE#147" lang="de" xmltv_id="SkyOne.de@HD">DE Sky One</channel>
+  <channel site="tv.post.lu" site_id="44020e80-21b7-11ec-8145-03bbc8fc81cf" lang="de" xmltv_id="SkyReplay.de@HD">DE Sky Replay</channel>
 </channels>
