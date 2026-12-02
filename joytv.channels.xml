@@ -71,4 +71,186 @@
   <channel site="sky.com" site_id="DE#118" lang="de" xmltv_id="SkyNature.de@HD">DE Sky Nature</channel>
   <channel site="sky.com" site_id="DE#147" lang="de" xmltv_id="SkyOne.de@HD">DE Sky One</channel>
   <channel site="tv.post.lu" site_id="44020e80-21b7-11ec-8145-03bbc8fc81cf" lang="de" xmltv_id="SkyReplay.de@HD">DE Sky Replay</channel>
+
+  <!-- Italia: canali aggiuntivi -->
+  <channel site="epgshare01.online" site_id="IT1#Discovery.Channel.it" lang="it" xmltv_id="DiscoveryChannel.it@SD">Discovery channel</channel>
+  <channel site="tivu.tv" site_id="32" lang="it" xmltv_id="DMAX.it@SD">DMAX</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="FU" lang="it" xmltv_id="Focus.it@SD">Focus</channel>
+  <channel site="tivu.tv" site_id="263" lang="it" xmltv_id="FoodNetwork.it@SD">Food network</channel>
+  <channel site="tivu.tv" site_id="68" lang="it" xmltv_id="Frisbee.it@SD">Frisbee</channel>
+  <channel site="tivu.tv" site_id="259" lang="it" xmltv_id="Giallo.it@SD">Giallo</channel>
+  <channel site="tivu.tv" site_id="287" lang="it" xmltv_id="HGTV.it@SD">HGTV</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9101" lang="it" xmltv_id="History.it@HD">History</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9893" lang="it" xmltv_id="InterTV.it@SD">InterTV</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KI" lang="it" xmltv_id="Iris.it@SD">Iris</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="I1" lang="it" xmltv_id="Italia1.it@SD">Italia 1</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="I2" lang="it" xmltv_id="Italia2.it@SD">Italia 2</channel>
+  <channel site="tivu.tv" site_id="67" lang="it" xmltv_id="K2.it@SD">K2</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KA" lang="it" xmltv_id="La5.it@SD">La5</channel>
+  <channel site="sky.com" site_id="IT#407" lang="it" xmltv_id="LA7.it@HD">La7</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11430" lang="it" xmltv_id="La7Cinema.it@HD">La7cinema</channel>
+  <channel site="superguidatv.it" site_id="lazio-style-channel/sky-sport/58" lang="it" xmltv_id="LazioStyleChannel.it" optional="true">LAzioStyle</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KQ" lang="it" xmltv_id="MediasetExtra.it@SD">Mediaset Extra</channel>
+  <channel site="dazn.com" site_id="it#xkl4tjojz1s7zrvhrly6sy2n" lang="it" xmltv_id="MilanTV.it@SD">MilanTV</channel>
+  <!-- Discovery Turbo è il nome attuale di MotorTrend. -->
+  <channel site="tivu.tv" site_id="262" lang="it" xmltv_id="DiscoveryTurbo.it@HD">MotorTrend</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9195" lang="it" xmltv_id="MTV.it@HD">MTV</channel>
+  <channel site="tv.blue.ch" site_id="1387" lang="it" xmltv_id="Sportitalia.it@SD">Sport Italia</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#6460" lang="it" xmltv_id="Super.it@SD">Super!</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#6000" lang="it" xmltv_id="SuperTennis.it@HD">SuperTennis HD</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="LT" lang="it" xmltv_id="TopCrime.it@SD">TOPcrime</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#8195" lang="it" xmltv_id="TV8.it@HD">TV8</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KF" lang="it" xmltv_id="TGCom24.it@SD">Tgcom 24</channel>
+
+  <!-- Sky Italia. Sky Collection è un alias; Sky Sport NBA usa Sky Sport Basket. -->
+  <channel site="guidatv.sky.it" site_id="DTH#9050" lang="it" xmltv_id="SkyCinemaAction.it@SD">Sky Cinema Action</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9047" lang="it" xmltv_id="SkyCinemaCollection.it@SD">Sky Cinema Collection</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9039" lang="it" xmltv_id="SkyCinemaComedy.it@SD">Sky Cinema Comedy</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#10518" lang="it" xmltv_id="SkyCinemaDrama.it@SD">Sky Cinema Drama</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9034" lang="it" xmltv_id="SkyCinemaDue.it@SD">Sky Cinema Due</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9042" lang="it" xmltv_id="SkyCinemaFamily.it@SD">Sky Cinema Family</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9055" lang="it" xmltv_id="SkyCinemaRomance.it@SD">Sky Cinema Romance</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#10515" lang="it" xmltv_id="SkyCinemaSuspense.it@SD">Sky Cinema Suspense</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9044" lang="it" xmltv_id="SkyCinemaUno.it@SD">Sky Cinema Uno</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9047" lang="it" xmltv_id="SkyCollection.it">Sky Collection</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11216" lang="it" xmltv_id="SkyCrime.it@HD">Sky Crime</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11241" lang="it" xmltv_id="SkyDocumentaries.it@SD">Sky Documentaries</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11055" lang="it" xmltv_id="GamberoRossoChannel.it@HD">Sky Gambero Rosso</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11246" lang="it" xmltv_id="SkyInvestigation.it@SD">Sky Investigation</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11245" lang="it" xmltv_id="SkyNature.it@SD">Sky Nature</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11244" lang="it" xmltv_id="SkySerie.it@SD">Sky Serie</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9094" lang="it" xmltv_id="SkySport24.it@SD">Sky Sport 24</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11497" lang="it" xmltv_id="SkySport251.it@SD" optional="true">Sky Sport 251</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11496" lang="it" xmltv_id="SkySport252.it@SD" optional="true">Sky Sport 252</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11494" lang="it" xmltv_id="SkySport253.it@SD" optional="true">Sky Sport 253</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11490" lang="it" xmltv_id="SkySport254.it@SD" optional="true">Sky Sport 254</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11491" lang="it" xmltv_id="SkySport255.it@SD" optional="true">Sky Sport 255</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11492" lang="it" xmltv_id="SkySport256.it@SD" optional="true">Sky Sport 256</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11386" lang="it" xmltv_id="SkySport257.it@SD" optional="true">Sky Sport 257</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9046" lang="it" xmltv_id="SkySport258.it@SD" optional="true">Sky Sport 258</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#8613" lang="it" xmltv_id="SkySport259.it@SD" optional="true">Sky Sport 259</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9093" lang="it" xmltv_id="SkySportArena.it@SD">Sky Sport Arena</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it@SD">Sky Sport Calcio</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9096" lang="it" xmltv_id="SkySportF1.it@SD">Sky Sport F1</channel>
+  <channel site="sky.com" site_id="IT#478" lang="it" xmltv_id="SkySportF1.it@HD">Sky Sport F1 HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#10254" lang="it" xmltv_id="SkySportGolf.it@SD">Sky Sport Golf</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11910" lang="it" xmltv_id="SkySportLegend.it@SD">Sky Sport Legend</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it@SD">Sky Sport Max</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11909" lang="it" xmltv_id="SkySportMix.it@SD">Sky Sport Mix</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9102" lang="it" xmltv_id="SkySportMotoGP.it@SD">Sky Sport MotoGP</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9116" lang="it" xmltv_id="SkySportBasket.it@SD">Sky Sport NBA</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11237" lang="it" xmltv_id="SkySportTennis.it@SD">Sky Sport Tennis</channel>
+  <channel site="sky.com" site_id="IT#23" lang="it" xmltv_id="SkySportUno.it@SD">Sky Sport Uno</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9117" lang="it" xmltv_id="SkyTG24.it@SD">Sky TG24</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9115" lang="it" xmltv_id="SkyUno.it@SD">Sky Uno</channel>
+  <channel site="sky.com" site_id="IT#432" lang="it" xmltv_id="SkyUno.it@Plus1HD">Sky UnoPlus</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#12255" lang="it" xmltv_id="SkyVoices.it">Sky Voices</channel>
+
+  <!-- Sport e canali internazionali -->
+  <channel site="dazn.com" site_id="it#1sehhy7rge0ld1jdgp57rl9aa5" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
+  <channel site="dazn.com" site_id="it#qcgkqrz3nkse16cntem7yxced" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
+  <channel site="dazn.com" site_id="it#dj5y80tag2lz1wwquvj5fg7y9" lang="it" xmltv_id="Eurosport3.fr@Italy" optional="true">Eurosport 3</channel>
+  <channel site="dazn.com" site_id="it#1k5xsn9kwz6b816w3j9ec7snxo" lang="it" xmltv_id="Eurosport4.fr@Italy" optional="true">Eurosport 4</channel>
+  <channel site="dazn.com" site_id="it#acc08vkaas1k1v8b0chty5832" lang="it" xmltv_id="Eurosport5.fr@Italy" optional="true">Eurosport 5</channel>
+  <channel site="dazn.com" site_id="it#gp2utgzli2gn1dyk6egoy3hnc" lang="it" xmltv_id="Eurosport6.fr@Italy" optional="true">Eurosport 6</channel>
+  <channel site="dazn.com" site_id="it#5o2uk7e63jrd1fqkp9vuymala" lang="it" xmltv_id="NFLNetwork.it@DAZN">NFL</channel>
+  <channel site="tvpassport.com" site_id="nba-tv-usa-hd/5645" lang="en" xmltv_id="NBATV.us@SD">NBA TV</channel>
+  <channel site="epgshare01.online" site_id="DE1#Motorvision.TV.de" lang="de" xmltv_id="Motorvision.de@SD">Motorvision</channel>
+  <channel site="sky.com" site_id="DE#267" lang="de" xmltv_id="SkySportBundesliga1.de@HD">Sky Sport Bundesliga</channel>
+  <channel site="sky.com" site_id="DE#145" lang="de" xmltv_id="SkySportPremierLeague.de@HD">Sky Sport Premier League</channel>
+  <channel site="sky.com" site_id="DE#129" lang="de" xmltv_id="SkySportTopEvent.de@HD">Sky Sport Top Event</channel>
+  <channel site="sky.com" site_id="GB#3625" lang="en" xmltv_id="TNTSports1.uk@HD">TNT Sports 1</channel>
+  <channel site="sky.com" site_id="GB#3627" lang="en" xmltv_id="TNTSports2.uk@HD">TNT Sports 2</channel>
+  <channel site="sky.com" site_id="GB#3629" lang="en" xmltv_id="TNTSports3.uk@HD">TNT Sports 3</channel>
+  <channel site="sky.com" site_id="GB#4040" lang="en" xmltv_id="TNTSports4.uk@HD">TNT Sports 4</channel>
+  <channel site="tv.blue.ch" site_id="634" lang="de" xmltv_id="TV24.ch@SD">TV24</channel>
+
+  <!-- Sky Sport Germania: i canali numerati e UHD possono essere attivi solo durante gli eventi -->
+  <channel site="sky.com" site_id="DE#268" lang="de" xmltv_id="SkySport1.de@HD" optional="true">DE Sky Sport 01</channel>
+  <channel site="sky.com" site_id="DE#278" lang="de" xmltv_id="SkySport2.de@HD" optional="true">DE Sky Sport 02</channel>
+  <channel site="sky.com" site_id="DE#288" lang="de" xmltv_id="SkySport3.de@HD" optional="true">DE Sky Sport 03</channel>
+  <channel site="sky.com" site_id="DE#298" lang="de" xmltv_id="SkySport4.de@HD" optional="true">DE Sky Sport 04</channel>
+  <channel site="sky.com" site_id="DE#308" lang="de" xmltv_id="SkySport5.de@HD" optional="true">DE Sky Sport 05</channel>
+  <channel site="sky.com" site_id="DE#318" lang="de" xmltv_id="SkySport6.de@HD" optional="true">DE Sky Sport 06</channel>
+  <channel site="sky.com" site_id="DE#328" lang="de" xmltv_id="SkySport7.de@HD" optional="true">DE Sky Sport 07</channel>
+  <channel site="sky.com" site_id="DE#338" lang="de" xmltv_id="SkySport8.de@HD" optional="true">DE Sky Sport 08</channel>
+  <channel site="sky.com" site_id="DE#258" lang="de" xmltv_id="SkySport9.de@HD" optional="true">DE Sky Sport 09</channel>
+  <channel site="sky.com" site_id="DE#269" lang="de" xmltv_id="SkySport10.de@HD" optional="true">DE Sky Sport 10</channel>
+  <channel site="sky.com" site_id="DE#105" lang="de" xmltv_id="SkySportBundesliga.de@HD">DE Sky Sport Bundesliga</channel>
+  <channel site="sky.com" site_id="DE#277" lang="de" xmltv_id="SkySportBundesliga2.de@HD" optional="true">DE Sky Sport Bundesliga 02</channel>
+  <channel site="sky.com" site_id="DE#287" lang="de" xmltv_id="SkySportBundesliga3.de@HD" optional="true">DE Sky Sport Bundesliga 03</channel>
+  <channel site="sky.com" site_id="DE#297" lang="de" xmltv_id="SkySportBundesliga4.de@HD" optional="true">DE Sky Sport Bundesliga 04</channel>
+  <channel site="sky.com" site_id="DE#307" lang="de" xmltv_id="SkySportBundesliga5.de@HD" optional="true">DE Sky Sport Bundesliga 05</channel>
+  <channel site="sky.com" site_id="DE#317" lang="de" xmltv_id="SkySportBundesliga6.de@HD" optional="true">DE Sky Sport Bundesliga 06</channel>
+  <channel site="sky.com" site_id="DE#327" lang="de" xmltv_id="SkySportBundesliga7.de@HD" optional="true">DE Sky Sport Bundesliga 07</channel>
+  <channel site="sky.com" site_id="DE#337" lang="de" xmltv_id="SkySportBundesliga8.de@HD" optional="true">DE Sky Sport Bundesliga 08</channel>
+  <channel site="sky.com" site_id="DE#257" lang="de" xmltv_id="SkySportBundesliga9.de@HD" optional="true">DE Sky Sport Bundesliga 09</channel>
+  <channel site="sky.com" site_id="DE#271" lang="de" xmltv_id="SkySportBundesliga10.de@HD" optional="true">DE Sky Sport Bundesliga 10</channel>
+  <channel site="sky.com" site_id="DE#552" lang="de" xmltv_id="SkySportBundesliga.de@UHD" optional="true">Sky Bundesliga UHD</channel>
+  <channel site="sky.com" site_id="DE#553" lang="de" xmltv_id="SkySport.de@UHD" optional="true">Sky Sport UHD</channel>
+  <channel site="sky.com" site_id="DE#17" lang="de" xmltv_id="SkySportF1.de@HD">DE Sky Sport F1</channel>
+  <channel site="sky.com" site_id="DE#144" lang="de" xmltv_id="SkySportGolf.de@HD">DE Sky Sport Golf</channel>
+  <channel site="sky.com" site_id="DE#108" lang="de" xmltv_id="SkySportNews.de@HD">DE Sky Sport News</channel>
+  <channel site="sky.com" site_id="DE#114" lang="de" xmltv_id="SkySportTennis.de@HD">DE Sky Sport Tennis</channel>
+  <channel site="sky.com" site_id="DE#101" lang="de" xmltv_id="UniversalTV.de@HD">DE Universal</channel>
+  <channel site="sky.com" site_id="DE#136" lang="de" xmltv_id="WarnerTVComedy.de@HD">DE Warner TV Comedy</channel>
+  <channel site="sky.com" site_id="DE#140" lang="de" xmltv_id="WarnerTVFilm.de@HD">DE Warner TV Film</channel>
+  <channel site="sky.com" site_id="DE#123" lang="de" xmltv_id="WarnerTVSerie.de@HD">DE Warner TV Serie</channel>
+  <channel site="sky.com" site_id="DE#4300" lang="de" xmltv_id="SportdigitalFUSSBALL.de@SD">SportDigital Fussball</channel>
+  <channel site="sky.com" site_id="DE#4301" lang="de" xmltv_id="Sportdigital1Plus.de@HD">SportDigital1+ HD</channel>
+  <channel site="web.magentatv.de" site_id="133" lang="de" xmltv_id="SYFY.de@SD">DE Syfy</channel>
+  <channel site="tv.blue.ch" site_id="2100" lang="de" xmltv_id="SportdigitalFUSSBALL2.de@HD">SportDigital Fussball 2</channel>
+
+  <!-- Rai e altri canali italiani -->
+  <channel site="raiplay.it" site_id="rai-1" lang="it" xmltv_id="Rai1.it@SD">Rai 1</channel>
+  <channel site="raiplay.it" site_id="rai-2" lang="it" xmltv_id="Rai2.it@SD">Rai 2</channel>
+  <channel site="raiplay.it" site_id="rai-3" lang="it" xmltv_id="Rai3.it@HD">Rai 3</channel>
+  <channel site="raiplay.it" site_id="rai-4" lang="it" xmltv_id="Rai4.it@SD">Rai 4</channel>
+  <channel site="raiplay.it" site_id="rai-5" lang="it" xmltv_id="Rai5.it@SD">Rai 5</channel>
+  <channel site="raiplay.it" site_id="rai-gulp" lang="it" xmltv_id="RaiGulp.it@SD">Rai Gulp</channel>
+  <channel site="raiplay.it" site_id="rai-movie" lang="it" xmltv_id="RaiMovie.it@SD">Rai Movie</channel>
+  <channel site="raiplay.it" site_id="rai-news-24" lang="it" xmltv_id="RaiNews24.it@SD">Rai News 24</channel>
+  <channel site="raiplay.it" site_id="rai-premium" lang="it" xmltv_id="RaiPremium.it@SD">Rai Premium</channel>
+  <channel site="raiplay.it" site_id="rai-sport" lang="it" xmltv_id="RaiSport.it@SD">Rai Sport</channel>
+  <channel site="raiplay.it" site_id="rai-storia" lang="it" xmltv_id="RaiStoria.it@SD">Rai Storia</channel>
+  <channel site="raiplay.it" site_id="rai-yoyo" lang="it" xmltv_id="RaiYoyo.it@SD">Rai Yoyo</channel>
+  <channel site="tv.blue.ch" site_id="337" lang="it" xmltv_id="RaiScuola.it@SD">Rai Scuola</channel>
+  <channel site="tivu.tv" site_id="140" lang="it" xmltv_id="Nove.it@SD">NOVE</channel>
+  <channel site="tivu.tv" site_id="19" lang="it" xmltv_id="RealTime.it@SD">Real Time</channel>
+  <channel site="tivu.tv" site_id="295" lang="it" xmltv_id="SportitaliaSolocalcio.it@SD">SI Solo Calcio</channel>
+  <channel site="sky.com" site_id="IT#460" lang="it" xmltv_id="DeAKids.it@SD">DeAKids</channel>
+  <channel site="sky.com" site_id="IT#320" lang="it" xmltv_id="Nickelodeon.it@SD">Nickelodeon</channel>
+  <channel site="sky.com" site_id="IT#424" lang="it" xmltv_id="NickJr.it@SD">Nickjr</channel>
+  <channel site="sky.com" site_id="IT#118" lang="it" xmltv_id="PrimeVideoSportsbar.it" optional="true">Prime Video</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11890" lang="it" xmltv_id="SkyAdventure.it@SD">Sky Adventure</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#8473" lang="it" xmltv_id="SkyArte.it@HD">Sky Arte</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9095" lang="it" xmltv_id="SkyAtlantic.it@SD">Sky Atlantic</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="R4" lang="it" xmltv_id="Rete4.it@SD">Rete 4</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="B7" lang="it" xmltv_id="GFVIPRegia1.it" optional="true">Regia1</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="B8" lang="it" xmltv_id="GFVIPRegia2.it" optional="true">Regia2</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="B9" lang="it" xmltv_id="GFVIPUnOraFa.it" optional="true">1 Ora fa</channel>
+
+  <!-- Svizzera, Francia e altri canali sportivi -->
+  <channel site="tv.blue.ch" site_id="356" lang="it" xmltv_id="RSILa1.ch@SD">RSI La1</channel>
+  <channel site="tv.blue.ch" site_id="357" lang="it" xmltv_id="RSILa2.ch@SD">RSI La2</channel>
+  <channel site="programme-tv.net" site_id="rmc-sport-1-452" lang="fr" xmltv_id="RMCSport1.fr@SD">RMC Sport 1</channel>
+  <channel site="tvpassport.com" site_id="fight-network-canada-hd/10984" lang="en" xmltv_id="FightNetwork.ca@SD">Fight Network HD</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#b4273871759a5631bd536d2214f175e5" lang="en" xmltv_id="FuboSportsNetwork.us@SD">Fubo Sports Network HD</channel>
+  <channel site="legaseriea.it" site_id="radiotv" lang="it" xmltv_id="RadioTVSerieA.it" optional="true">Radio TV Serie A</channel>
+  <channel site="dazn.com" site_id="it#vowt32ah7gwx1pz824i5ntrwz" lang="it" xmltv_id="RedBullTV.it@DAZN">Red Bull TV</channel>
+
+  <!-- Alias JoyTv: usare lo stesso xmltv_id della voce corrispondente -->
+  <!-- Da DE Sky Sport 01 a 10: Sky Sport 01 HD a 10 HD. -->
+  <!-- Da DE Sky Sport Bundesliga 02 a 07: Sky Bundesliga 02 HD a 07 HD. -->
+  <!-- SkySportBundesliga1.de@HD: Sky Sport Bundesliga, DE Sky Sport Bundesliga 01, Sky Bundesliga 01 HD. -->
+  <!-- SkySportMix.de@HD: CH Sky Sport Mix, DE Sky Sport Mix. -->
+  <!-- SkySportPremierLeague.de@HD: Sky Sport Premier League, DE Sky Sport Premier League. -->
+  <!-- SkySportTopEvent.de@HD: Sky Sport Top Event, DE Sky Sport Top Event. -->
+  <!-- SkySportNews.de@HD: DE Sky Sport News, Sky Sport News HD. -->
+  <!-- Eurosport1.fr@Italy: Eurosport 1, EUROSPORT 1, Eurosport1, Eurosport HD. -->
+  <!-- Eurosport2.fr@Italy: Eurosport 2, EUROSPORT 2, Eurosport2. -->
+  <!-- DiscoveryChannel.it@SD: Discovery channel, Discovery. -->
+  <!-- Motorvision.de@SD: Motorvision, Motorvision TV HD. -->
+  <!-- NFLNetwork.it@DAZN: NFL, NFL Network. -->
+  <!-- RedBullTV.it@DAZN: Red Bull TV, RedBull TV. -->
 </channels>
