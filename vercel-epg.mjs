@@ -14,7 +14,7 @@ function send(response, status, body) {
   response.end(JSON.stringify(body))
 }
 
-async function refreshGuide() {
+async function refreshGuide(oidcToken) {
   const directory = await mkdtemp(join(tmpdir(), 'joytv-epg-'))
   try {
     const output = join(directory, 'guide.xml')
@@ -23,8 +23,13 @@ async function refreshGuide() {
       `--channels=${channels}`, '--days=3', `--output=${output}`
     ], { timeout: 240_000 })
     console.log(stdout.trim())
+    // The uploader runs in a separate process and cannot read Vercel's request headers.
+    const uploadEnv = typeof oidcToken === 'string' && oidcToken
+      ? { ...process.env, VERCEL_OIDC_TOKEN: oidcToken }
+      : process.env
     const upload = await run(process.execPath, ['upload-epg.mjs', output, channels], {
-      timeout: 30_000
+      timeout: 30_000,
+      env: uploadEnv
     })
     return upload.stdout.trim()
   } finally {
@@ -48,7 +53,7 @@ createServer(async (request, response) => {
 
   running = true
   try {
-    const url = await refreshGuide()
+    const url = await refreshGuide(request.headers['x-vercel-oidc-token'])
     console.log(`EPG pubblicato: ${url}`)
     send(response, 200, { url })
   } catch (error) {
