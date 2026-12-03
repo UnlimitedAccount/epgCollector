@@ -45,7 +45,7 @@ if (channelsPath) {
   }
 }
 
-const { url } = await put('guide.xml.gz', gzipSync(xml), {
+const { url } = await put('guide.xml.gz', gzipSync(withChannelLogos(xml)), {
   access: 'public',
   contentType: 'application/gzip',
   addRandomSuffix: false,
@@ -54,3 +54,39 @@ const { url } = await put('guide.xml.gz', gzipSync(xml), {
 })
 
 console.log(url)
+
+function withChannelLogos(xml) {
+  const guide = XmlDocument.fromString(xml)
+  try {
+    const logos = new Map()
+    for (const channel of guide.find('/tv/channel[@id]')) {
+      const [icon] = channel.find('icon[normalize-space(@src)][1]')
+      if (icon) logos.set(channel.attr('id').value, icon.attr('src').value.trim())
+    }
+
+    if (!logos.size) return xml
+
+    let updated = false
+    const needsLogo = '/tv/programme[not(icon[normalize-space(@src)] or image[normalize-space(@src) or normalize-space(.)])]'
+    const iconPosition = [
+      '*[self::icon or self::url or self::country or self::episode-num or self::video or self::audio',
+      'or self::previously-shown or self::premiere or self::last-chance or self::new or self::subtitles',
+      'or self::rating or self::star-rating or self::review or self::image][1]'
+    ].join(' ')
+    for (const programme of guide.find(needsLogo)) {
+      const logo = logos.get(programme.attr('channel')?.value)
+      if (!logo) continue
+
+      const [nextField] = programme.find(iconPosition)
+      const icon = nextField?.name === 'icon'
+        ? nextField
+        : nextField?.prependElement('icon') ?? programme.addElement('icon')
+      icon.setAttr('src', logo)
+      updated = true
+    }
+
+    return updated ? guide.toString() : xml
+  } finally {
+    guide.dispose()
+  }
+}
